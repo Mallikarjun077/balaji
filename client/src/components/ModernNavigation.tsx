@@ -60,7 +60,7 @@ export function ModernNavigation() {
 
   return (
     <nav className="fixed top-0 left-0 right-0 bg-white shadow z-50">
-      <div className="max-w-7xl mx-auto px-4">
+      <div className="max-w-8xl mx-auto px-4">
 
         {/* HEADER */}
         <div className="h-20 flex justify-between items-center">
@@ -91,7 +91,7 @@ export function ModernNavigation() {
           </button>
 
           {/* DESKTOP NAV */}
-          <div className="hidden lg:flex gap-6 items-center">
+          <div className="hidden lg:flex gap-8 m-2 items-center">
             {navLinks.map((link) => (
               <div key={link.label} className="relative group">
 

@@ -1,4 +1,4 @@
-import heroImage from "@assets/stock_images/happy_children_learn_13113239.jpg";
+import heroImage from "@assets/stock_images/hero.jpg";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 
@@ -9,7 +9,7 @@ export function ModernHero() {
       <img
         src={heroImage}
         alt="Shree Balaji Foundation"
-        className="w-full h-[500px] object-cover object-top animate-ken-burns"
+        className="w-full h-[600px] object-cover object-top animate-ken-burns"
         data-testid="img-hero"
       />
       
